@@ -14,4 +14,4 @@ runs:
   steps:
     - name: iroiro
       shell: bash
-      run: echo "iroiro"
+      run: npm install
