@@ -9,6 +9,7 @@ inputs:
     default: 'secret'
   
 runs:
+  using: composite
   steps:
       - run: echo "something Review"
 
