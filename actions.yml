@@ -1,0 +1,14 @@
+name: 'review'
+
+inputs:
+  REVIEW_APP_ID:
+    required: false
+    default: 'id'
+  REVIEW_APP_SECRET:
+    required: false
+    default: 'secret'
+  
+runs:
+  steps:
+      - run: echo "something Review"
+
