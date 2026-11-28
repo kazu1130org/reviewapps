@@ -1,4 +1,5 @@
 name: 'review'
+description: 'A minimal working composite action'
 
 inputs:
   REVIEW_APP_ID:
@@ -9,7 +10,8 @@ inputs:
     default: 'secret'
   
 runs:
-  using: composite
+  using: "composite"
   steps:
-      - run: echo "something Review"
-
+    - name: iroiro
+      shell: bash
+      run: echo "iroiro"
